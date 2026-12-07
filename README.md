@@ -34,21 +34,22 @@ AdventureWorks Cycles, fabricant mondial d'équipement de cyclisme, disposait de
 
 ## Aperçu des pages
 
-### Page Map — où AdventureWorks vend-elle ?
+### Page Map — où AdventureWorks vend-t-elle ? 25 164 commandes réparties sur trois continents
 
 ![Page Map du rapport AdventureWorks](images/map.png)
 
 Six marchés seulement, répartis sur trois continents :
 
-| Continent | Revenus | Part | Principaux pays |
+| Continent | Commandes | Part | Détail par pays |
 |---|---|---|---|
-| Amérique du Nord | ≈ 9,7 M $ | 39 % | États-Unis 7,9 M $ · Canada 1,8 M $ |
-| Europe | ≈ 7,8 M $ | 31 % | Royaume-Uni 2,9 M $ · Allemagne 2,5 M $ · France 2,4 M $ |
-| Pacifique | ≈ 7,4 M $ | 30 % | Australie (2ᵉ marché du groupe) |
+| Amérique du Nord | 11 724 | 46,6 % | États-Unis 8 700 · Canada 3 024 |
+| Europe | 7 380 | 29,3 % | Royaume-Uni 2 771 · France 2 315 · Allemagne 2 294 |
+| Pacifique | 6 060 | 24,1 % | Australie 6 060 (2ᵉ marché du groupe) |
+| **Total** | **25 164** | **100 %** | |
 
-Aucune présence en Asie, en Amérique du Sud ou en Afrique : la carte pose la question de l'expansion géographique. Les boutons en haut — **Select all / Europe / North America / Pacific** — sont des **signets (bookmarks)** qui filtrent la vue par continent en un clic.
+Près d'une commande sur deux vient d'Amérique du Nord, et l'Australie, à elle seule, est le deuxième marché du groupe. Aucune présence en Asie, en Amérique du Sud ou en Afrique : la carte pose la question de l'expansion géographique. Les boutons en haut — **Select all / Europe / North America / Pacific** — sont des **signets (bookmarks)** qui filtrent la vue par continent en un clic.
 
-*Totaux recalculés depuis les fichiers sources du projet et réconciliés avec le total du rapport : 24,9 M $.*
+*Totaux recalculés depuis les fichiers sources du projet, vérifiés dans le rapport et réconciliés avec le total : 25 164 commandes (25,2 K affichées dans Power BI).*
 
 ### Page Product Detail — chaque produit par rapport à ses cibles
 
