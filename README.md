@@ -35,8 +35,9 @@ AdventureWorks Cycles, fabricant mondial d'équipement de cyclisme, disposait de
 ## Aperçu des pages
 
 **Page Map — où AdventureWorks vend-elle ?**
+![Revenus par continent — animation](images/map-continents.gif)
 ![Page Map du rapport AdventureWorks](images/map.png)
-Six marchés seulement : les **États-Unis dominent largement** (plus grosse bulle), suivis de l'**Australie**, puis du Canada et d'un trio européen (Royaume-Uni, France, Allemagne). Aucune présence en Asie, en Amérique du Sud ou en Afrique : la carte pose la question de l'expansion. Les boutons en haut — **Select all / Europe / North America / Pacific** — sont des **signets (bookmarks)** qui filtrent la vue par continent en un clic.
+Six marchés seulement, répartis sur 3 continents : **Amérique du Nord ≈ 9,7 M $ (39 %**, États-Unis 7,9 M $, Canada 1,8 M $), **Europe ≈ 7,8 M $ (31 %**, Royaume-Uni 2,9 M $, Allemagne 2,5 M $, France 2,4 M $) et **Pacifique ≈ 7,4 M $ (30 %**, l'Australie à elle seule, 2e marché du groupe). Aucune présence en Asie, en Amérique du Sud ou en Afrique : la carte pose la question de l'expansion. Les boutons en haut — **Select all / Europe / North America / Pacific** — sont des **signets (bookmarks)** qui filtrent la vue par continent en un clic. *(Totaux recalculés depuis les fichiers sources du projet et réconciliés avec le total du rapport : 24,9 M $.)*
 
 **Page Product Detail — chaque produit contre ses cibles**
 ![Page Product Detail du rapport AdventureWorks](images/product-detail.png)
