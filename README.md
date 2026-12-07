@@ -30,7 +30,21 @@ AdventureWorks Cycles, fabricant mondial d'équipement de cyclisme, disposait de
 1. **Executive Dashboard** — KPI en cartes, tendance des revenus, commandes par catégorie, top 10 produits avec taux de retour, comparaisons mensuel sur mensuel
 2. **Map** — revenus par pays, filtrable par continent
 3. **Product Detail** — performance par produit contre les cibles mensuelles, tendance du profit, accès par drill-through
-4. **Customer Detail** — 10 500 clients, revenu par client, top 100 clients par revenu, segmentation
+4. **Customer Detail** — 17 400 clients uniques, 1 431 $ de revenu moyen par client, top 100 clients par revenu (615 329 $), segmentation par niveau de revenu et par profession
+
+## Aperçu des pages
+
+**Page Map — où AdventureWorks vend-elle ?**
+![Page Map du rapport AdventureWorks](images/map.png)
+Six marchés seulement : les **États-Unis dominent largement** (plus grosse bulle), suivis de l'**Australie**, puis du Canada et d'un trio européen (Royaume-Uni, France, Allemagne). Aucune présence en Asie, en Amérique du Sud ou en Afrique : la carte pose la question de l'expansion. Les boutons en haut — **Select all / Europe / North America / Pacific** — sont des **signets (bookmarks)** qui filtrent la vue par continent en un clic.
+
+**Page Product Detail — chaque produit contre ses cibles**
+![Page Product Detail du rapport AdventureWorks](images/product-detail.png)
+Ici, le produit le plus vendu, la bouteille *Water Bottle – 30 oz.* : **404 commandes** dans le mois contre une cible de 438, **4 067 $ de revenus** (cible 4 292 $) et **2 546 $ de profit** (cible 2 687 $) — légèrement sous les trois cibles, ce que les jauges montrent immédiatement. Le curseur **Price Adjustment (+10 %)** recalcule le profit ajusté en direct (courbe turquoise) : c'est un paramètre what-if DAX. Le sélecteur de métrique (Orders / Revenue / Profit / Returns) est un paramètre de champ.
+
+**Page Customer Detail — qui sont les clients qui comptent ?**
+![Page Customer Detail du rapport AdventureWorks](images/customer-detail.png)
+**17 400 clients uniques** et un revenu moyen de **1 431 $ par client**. Le top 100 des clients cumule à lui seul 1 272 commandes et **615 329 $** de revenus ; le premier client, **Maurice Shan**, pèse 12 408 $ en 6 commandes. Les commandes viennent surtout des revenus moyens (11,6 K) et faibles (10,3 K) — les hauts revenus ne pèsent que 2,8 K — et des professions qualifiées (*Professional* 7,9 K, *Skilled Manual* 6,0 K). Un bouton bascule entre *Total Customers* et *Revenue per Customer*.
 
 ### Interactivité (le cœur du projet)
 - **Signets (bookmarks)** et boutons de navigation entre les vues
