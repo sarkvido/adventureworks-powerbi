@@ -74,7 +74,10 @@ Les commandes viennent surtout des revenus moyens (11,6 K) et faibles (10,3 K) �
 - Panneau de filtres personnalisé, segments (slicers) et interactions entre visuels ajustées visuel par visuel
 
 ## Résultats clés (visibles sur la page Executive ci-dessus)
-- Revenus **×3,1** entre le premier semestre 2021 (3,0 M $) et le premier semestre 2022 (9,2 M $) — la tendance hebdomadaire monte sans interruption de la mi-2021 à juin 2022
+- Revenus **×3,1** en un an :
+  - Premier semestre 2021 : 3,0 M $
+  - Premier semestre 2022 : 9,2 M $
+  - La tendance hebdomadaire monte sans interruption de la mi-2021 à juin 2022
 - Marge bénéficiaire de **42 %** sur la période (10,5 M $ de profit pour 24,9 M $ de revenus)
 - Commandes par catégorie : **Accessories 17,0 K**, **Bikes 13,9 K**, **Clothing 7,0 K**
 - Produit le plus commandé : la bouteille *Water Bottle – 30 oz.* (3 983 commandes) ; le type de produit le plus commandé est *Tires and Tubes*
