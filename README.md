@@ -4,6 +4,8 @@
 
 ![Tableau de bord AdventureWorks](images/dashboard.png)
 
+**Fichier Power BI téléchargeable :** [AdventureWorks_Report_FINAL.pbix](AdventureWorks_Report_FINAL.pbix) — ouvrez-le dans Power BI Desktop (gratuit) pour explorer le modèle de données, les mesures DAX et les 4 pages interactives du rapport.
+
 ## La question d'affaires
 
 AdventureWorks Cycles, fabricant mondial d'équipement de cyclisme, disposait de ses ventes, retours, produits, clients et territoires dans 9 fichiers CSV séparés. La direction n'avait aucune vue unique pour suivre les indicateurs clés (revenus, profit, commandes, retours), comparer les régions, analyser les produits et identifier les clients à forte valeur.
